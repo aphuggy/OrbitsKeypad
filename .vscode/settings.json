@@ -1,8 +1,8 @@
 {
     "idf.adapterTargetName": "esp32s3",
     "idf.openOcdConfigs": [
-        "board/esp32s3-builtin.cfg"
+        "board/esp32s3-bridge.cfg"
     ],
-    "idf.portWin": "COM11",
+    "idf.portWin": "COM3",
     "idf.flashType": "UART"
 }

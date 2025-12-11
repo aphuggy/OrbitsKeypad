@@ -157,7 +157,7 @@ static void app_send_hid_F9(void)
 {
     // Keyboard output: Send key 'F9' pressed and released
     ESP_LOGI(TAG, "Sending Keyboard report");
-    uint8_t keycode[6] = {HID_KEY_F9};
+    uint8_t keycode[6] = {HID_KEY_BRACKET_RIGHT};
     tud_hid_keyboard_report(HID_ITF_PROTOCOL_KEYBOARD, 0, keycode);
     vTaskDelay(pdMS_TO_TICKS(50));
     tud_hid_keyboard_report(HID_ITF_PROTOCOL_KEYBOARD, 0, NULL);
@@ -167,7 +167,7 @@ static void app_send_hid_F5(void)
 {
     // Keyboard output: Send key 'F5' pressed and released
     ESP_LOGI(TAG, "Sending Keyboard report");
-    uint8_t keycode[6] = {HID_KEY_F5};
+    uint8_t keycode[6] = {HID_KEY_BRACKET_LEFT};
     tud_hid_keyboard_report(HID_ITF_PROTOCOL_KEYBOARD, 0, keycode);
     vTaskDelay(pdMS_TO_TICKS(50));
     tud_hid_keyboard_report(HID_ITF_PROTOCOL_KEYBOARD, 0, NULL);
@@ -177,7 +177,7 @@ static void app_send_hid_F8(void)
 {
     // Keyboard output: Send key 'F8' pressed and released
     ESP_LOGI(TAG, "Sending Keyboard report");
-    uint8_t keycode[6] = {HID_KEY_F8};
+    uint8_t keycode[6] = {HID_KEY_BRACKET_LEFT};
     tud_hid_keyboard_report(HID_ITF_PROTOCOL_KEYBOARD, 0, keycode);
     vTaskDelay(pdMS_TO_TICKS(50));
     tud_hid_keyboard_report(HID_ITF_PROTOCOL_KEYBOARD, 0, NULL);
@@ -187,7 +187,7 @@ static void app_send_hid_F10(void)
 {
     // Keyboard output: Send key 'F10' pressed and released
     ESP_LOGI(TAG, "Sending Keyboard report");
-    uint8_t keycode[6] = {HID_KEY_F10};
+    uint8_t keycode[6] = {HID_KEY_BRACKET_RIGHT};
     tud_hid_keyboard_report(HID_ITF_PROTOCOL_KEYBOARD, 0, keycode);
     vTaskDelay(pdMS_TO_TICKS(50));
     tud_hid_keyboard_report(HID_ITF_PROTOCOL_KEYBOARD, 0, NULL);
