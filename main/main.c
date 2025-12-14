@@ -248,7 +248,7 @@ void app_main(void)
 
             if (!send_hid_F5) {
                 app_send_hid_F5();
-                vTaskDelay(pdMS_TO_TICKS(500));
+                vTaskDelay(pdMS_TO_TICKS(300));
             }
             send_hid_F5 = gpio_get_level(APP_F5);
 
@@ -256,7 +256,7 @@ void app_main(void)
 
             if (!send_hid_F8) {
                 app_send_hid_F8();
-                vTaskDelay(pdMS_TO_TICKS(500));
+                vTaskDelay(pdMS_TO_TICKS(300));
             }
             send_hid_F8 = gpio_get_level(APP_F8);
 
@@ -264,7 +264,7 @@ void app_main(void)
 
             if (!send_hid_F9) {
                 app_send_hid_F9();
-                vTaskDelay(pdMS_TO_TICKS(500));
+                vTaskDelay(pdMS_TO_TICKS(300));
             }
             send_hid_F9 = gpio_get_level(APP_F9);
 
@@ -272,7 +272,7 @@ void app_main(void)
 
             if (!send_hid_F10) {
                 app_send_hid_F10();
-                vTaskDelay(pdMS_TO_TICKS(500));
+                vTaskDelay(pdMS_TO_TICKS(300));
             }
             send_hid_F10 = gpio_get_level(APP_F10);
         }
